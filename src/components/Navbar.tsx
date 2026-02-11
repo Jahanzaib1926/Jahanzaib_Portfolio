@@ -1,4 +1,4 @@
-import { Moon, Sun, Download } from 'lucide-react';
+import { Moon, Sun, Download, Code2 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 
 export const Navbar = () => {
@@ -22,8 +22,12 @@ export const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <a href="#home" className="text-xl font-mono font-bold text-gray-900 dark:text-white">
-            Dev Jahanzaib
+          <a 
+            href="#home" 
+            className="flex items-center gap-2 text-xl font-bold text-gray-900 dark:text-white hover:text-teal-600 dark:hover:text-teal-400 transition-colors duration-300"
+          >
+            <Code2 size={22} className="text-teal-600 dark:text-teal-400" />
+            <span>Dev Jahanzaib</span>
           </a>
 
           <div className="hidden md:flex space-x-8">
